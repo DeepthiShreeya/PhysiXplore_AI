@@ -1,0 +1,17 @@
+# Python package dependencies required to run the application.
+
+langchain>=0.1.0
+langchain-community
+openai
+tiktoken
+python-dotenv
+pandas
+faiss-cpu
+chromadb
+pypdf
+streamlit
+tqdm
+requests
+pyttsx3
+wikipedia-api
+google-api-python-client

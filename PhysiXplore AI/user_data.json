@@ -1,0 +1,2852 @@
+{
+  "Deepthi Shreeya": {
+    "class_level": "12th",
+    "diag_done": true,
+    "diag_questions": [
+      {
+        "q": "In electrodynamics, what is the unit of electric current?",
+        "opts": [
+          "A. Ampere",
+          "B. Coulomb",
+          "C. Ohm",
+          "D. Volt"
+        ],
+        "ans": "A",
+        "topic": "Electrodynamics"
+      },
+      {
+        "q": "Which of the following optical devices uses total internal reflection to transmit light?",
+        "opts": [
+          "A. Microscope",
+          "B. Telescope",
+          "C. Fiber optic cable",
+          "D. Camera"
+        ],
+        "ans": "C",
+        "topic": "Optics"
+      },
+      {
+        "q": "Which of the following is a characteristic of modern physics?",
+        "opts": [
+          "A. Study of classical mechanics",
+          "B. Study of quantum mechanics",
+          "C. Study of thermodynamics",
+          "D. Study of relativity"
+        ],
+        "ans": "B",
+        "topic": "Modern Physics"
+      },
+      {
+        "q": "In nuclear physics, what is the process by which a heavy nucleus splits into smaller nuclei?",
+        "opts": [
+          "A. Fusion",
+          "B. Fission",
+          "C. Radioactive decay",
+          "D. Alpha decay"
+        ],
+        "ans": "B",
+        "topic": "Nuclear"
+      },
+      {
+        "q": "Which of the following particles is found in the nucleus of an atom?",
+        "opts": [
+          "A. Electron",
+          "B. Proton",
+          "C. Neutron",
+          "D. Photon"
+        ],
+        "ans": "B",
+        "topic": "Nuclear"
+      },
+      {
+        "q": "Which of the following is NOT a property of electric field lines?",
+        "opts": [
+          "A. They are always perpendicular to the surface of a conductor",
+          "B. They point towards negative charges and away from positive charges",
+          "C. They do not intersect each other",
+          "D. They are always circular in shape"
+        ],
+        "ans": "D",
+        "topic": "Electrodynamics"
+      },
+      {
+        "q": "What is the phenomenon where light changes direction as it passes from one medium to another?",
+        "opts": [
+          "A. Reflection",
+          "B. Refraction",
+          "C. Diffraction",
+          "D. Dispersion"
+        ],
+        "ans": "B",
+        "topic": "Optics"
+      },
+      {
+        "q": "Which of the following is a characteristic of quantum mechanics?",
+        "opts": [
+          "A. Particles have definite positions and momenta at all times",
+          "B. The behavior of particles is deterministic",
+          "C. The uncertainty principle states that the position and momentum of a particle cannot be simultaneously measured with arbitrary precision",
+          "D. Classical physics can accurately describe the behavior of particles at the quantum level"
+        ],
+        "ans": "C",
+        "topic": "Modern Physics"
+      },
+      {
+        "q": "Which of the following particles is NOT found in the nucleus of an atom?",
+        "opts": [
+          "A. Proton",
+          "B. Neutron",
+          "C. Electron",
+          "D. Nucleon"
+        ],
+        "ans": "C",
+        "topic": "Nuclear"
+      },
+      {
+        "q": "What process is responsible for the energy production in the sun?",
+        "opts": [
+          "A. Nuclear fission",
+          "B. Nuclear fusion",
+          "C. Radioactive decay",
+          "D. Electron capture"
+        ],
+        "ans": "B",
+        "topic": "Nuclear"
+      },
+      {
+        "q": "What is the SI unit of electric current?",
+        "opts": [
+          "A. Ampere",
+          "B. Volt",
+          "C. Ohm",
+          "D. Coulomb"
+        ],
+        "ans": "A",
+        "topic": "Electrodynamics"
+      },
+      {
+        "q": "Which of the following phenomena explains the bending of light as it passes from one medium to another?",
+        "opts": [
+          "A. Reflection",
+          "B. Refraction",
+          "C. Diffraction",
+          "D. Interference"
+        ],
+        "ans": "B",
+        "topic": "Optics"
+      },
+      {
+        "q": "Which of the following is a property of a photon?",
+        "opts": [
+          "A. Massless",
+          "B. Negative charge",
+          "C. Proton",
+          "D. Neutron"
+        ],
+        "ans": "A",
+        "topic": "Modern Physics"
+      },
+      {
+        "q": "What is the process in which a heavy nucleus splits into two or more lighter nuclei?",
+        "opts": [
+          "A. Nuclear fusion",
+          "B. Nuclear fission",
+          "C. Radioactive decay",
+          "D. Nuclear transmutation"
+        ],
+        "ans": "B",
+        "topic": "Nuclear"
+      },
+      {
+        "q": "Which of the following particles is found in the nucleus of an atom?",
+        "opts": [
+          "A. Proton",
+          "B. Electron",
+          "C. Neutron",
+          "D. Photon"
+        ],
+        "ans": "A",
+        "topic": "Nuclear"
+      },
+      {
+        "q": "Which of the following is not a fundamental force in nature?",
+        "opts": [
+          "A. Electromagnetic force",
+          "B. Gravitational force",
+          "C. Strong nuclear force",
+          "D. Centripetal force"
+        ],
+        "ans": "D",
+        "topic": "Nuclear"
+      },
+      {
+        "q": "In the photoelectric effect, increasing the intensity of light incident on a metal surface will most likely result in:",
+        "opts": [
+          "A. Increased kinetic energy of emitted electrons",
+          "B. Decreased kinetic energy of emitted electrons",
+          "C. No change in kinetic energy of emitted electrons",
+          "D. Stopping the emission of electrons"
+        ],
+        "ans": "A",
+        "topic": "Modern Physics"
+      },
+      {
+        "q": "When a light ray travels from air into glass, which of the following will occur?",
+        "opts": [
+          "A. Refraction",
+          "B. Reflection",
+          "C. Diffraction",
+          "D. Interference"
+        ],
+        "ans": "A",
+        "topic": "Optics"
+      },
+      {
+        "q": "Which of the following statements about electromagnetic waves is true?",
+        "opts": [
+          "A. They do not require a medium to propagate",
+          "B. They travel slower in a vacuum compared to in air",
+          "C. They have high mechanical energy",
+          "D. They are longitudinal waves"
+        ],
+        "ans": "A",
+        "topic": "Electrodynamics"
+      },
+      {
+        "q": "The half-life of a radioactive substance is the time taken for:",
+        "opts": [
+          "A. Half of the substance to undergo decay",
+          "B. The substance to lose all of its radioactivity",
+          "C. The substance to double in radioactivity",
+          "D. The substance to become stable"
+        ],
+        "ans": "A",
+        "topic": "Nuclear"
+      },
+      {
+        "q": "In electrodynamics, the phenomenon of electromagnetic induction is based on which of the following principles?",
+        "opts": [
+          "A. Ohm's Law",
+          "B. Faraday's Law",
+          "C. Coulomb's Law",
+          "D. Newton's Third Law"
+        ],
+        "ans": "B",
+        "topic": "Electrodynamics"
+      },
+      {
+        "q": "Which of the following optical devices is used to correct vision problems such as nearsightedness or farsightedness?",
+        "opts": [
+          "A. Microscope",
+          "B. Telescope",
+          "C. Contact lens",
+          "D. Laser pointer"
+        ],
+        "ans": "C",
+        "topic": "Optics"
+      },
+      {
+        "q": "The photoelectric effect is a phenomenon in modern physics that demonstrates the particle-like behavior of which of the following?",
+        "opts": [
+          "A. Electrons",
+          "B. Photons",
+          "C. Protons",
+          "D. Neutrons"
+        ],
+        "ans": "B",
+        "topic": "Modern Physics"
+      },
+      {
+        "q": "In nuclear physics, the process of radioactive decay involves the spontaneous transformation of an unstable atomic nucleus into a more stable configuration by emitting which of the following particles?",
+        "opts": [
+          "A. Electrons",
+          "B. Protons",
+          "C. Neutrons",
+          "D. Alpha particles"
+        ],
+        "ans": "D",
+        "topic": "Nuclear"
+      },
+      {
+        "q": "Which of the following is a key concept in electrodynamics that describes the relationship between electric charge, electric field, and electric potential?",
+        "opts": [
+          "A. Gauss's Law",
+          "B. Snell's Law",
+          "C. Hooke's Law",
+          "D. Kepler's Laws"
+        ],
+        "ans": "A",
+        "topic": "Electrodynamics"
+      },
+      {
+        "q": "Which of the following best describes the phenomenon of electromagnetic induction?",
+        "opts": [
+          "A. The generation of an electric current by a changing magnetic field",
+          "B. The generation of a magnetic field by an electric current",
+          "C. The attraction or repulsion of charged particles",
+          "D. The transfer of heat through electromagnetic waves"
+        ],
+        "ans": "A",
+        "topic": "Electrodynamics"
+      },
+      {
+        "q": "In which of the following situations would total internal reflection occur?",
+        "opts": [
+          "A. Light traveling from air into glass at an angle greater than the critical angle",
+          "B. Light traveling from glass into air at an angle less than the critical angle",
+          "C. Light traveling from air into glass perpendicular to the surface",
+          "D. Light traveling from glass into air perpendicular to the surface"
+        ],
+        "ans": "A",
+        "topic": "Optics"
+      },
+      {
+        "q": "Which of the following particles is not a part of the standard model of particle physics?",
+        "opts": [
+          "A. Quark",
+          "B. Neutrino",
+          "C. Photon",
+          "D. Proton"
+        ],
+        "ans": "D",
+        "topic": "Modern Physics"
+      },
+      {
+        "q": "What process is responsible for the energy production in the core of the Sun?",
+        "opts": [
+          "A. Nuclear fusion",
+          "B. Nuclear fission",
+          "C. Radioactive decay",
+          "D. Electromagnetic radiation"
+        ],
+        "ans": "A",
+        "topic": "Nuclear"
+      },
+      {
+        "q": "Which of the following is a fundamental force in nature that is responsible for holding atomic nuclei together?",
+        "opts": [
+          "A. Strong nuclear force",
+          "B. Weak nuclear force",
+          "C. Electromagnetic force",
+          "D. Gravitational force"
+        ],
+        "ans": "A",
+        "topic": "Nuclear"
+      },
+      {
+        "q": "In electrodynamics, which law states that the induced electromotive force (emf) in any closed circuit is equal to the rate of change of magnetic flux through the circuit?",
+        "opts": [
+          "A. Faraday's law of electromagnetic induction",
+          "B. Amp\u00e8re's law",
+          "C. Ohm's law",
+          "D. Coulomb's law"
+        ],
+        "ans": "A",
+        "topic": "Electrodynamics"
+      },
+      {
+        "q": "Which of the following optical devices uses total internal reflection to transmit light signals through optical fibers?",
+        "opts": [
+          "A. Concave lens",
+          "B. Convex lens",
+          "C. Prism",
+          "D. Mirror"
+        ],
+        "ans": "C",
+        "topic": "Optics"
+      },
+      {
+        "q": "Which phenomenon in modern physics describes the behavior of particles like electrons as both particles and waves?",
+        "opts": [
+          "A. Photoelectric effect",
+          "B. Dual nature of light",
+          "C. Uncertainty principle",
+          "D. Wave-particle duality"
+        ],
+        "ans": "D",
+        "topic": "Modern Physics"
+      },
+      {
+        "q": "In nuclear physics, which process involves the splitting of a heavy nucleus into two or more lighter nuclei along with the release of a large amount of energy?",
+        "opts": [
+          "A. Fusion",
+          "B. Fission",
+          "C. Radioactive decay",
+          "D. Alpha decay"
+        ],
+        "ans": "B",
+        "topic": "Nuclear"
+      },
+      {
+        "q": "What is the unit of radioactivity used to measure the rate of decay of radioactive substances?",
+        "opts": [
+          "A. Becquerel",
+          "B. Curie",
+          "C. Gray",
+          "D. Sievert"
+        ],
+        "ans": "A",
+        "topic": "Nuclear"
+      },
+      {
+        "q": "In electrodynamics, what is the SI unit of electric charge?",
+        "opts": [
+          "A. Ampere",
+          "B. Coulomb",
+          "C. Ohm",
+          "D. Volt"
+        ],
+        "ans": "B",
+        "topic": "Electrodynamics"
+      },
+      {
+        "q": "Which of the following optical devices uses total internal reflection to transmit light?",
+        "opts": [
+          "A. Concave lens",
+          "B. Prism",
+          "C. Convex mirror",
+          "D. Diffraction grating"
+        ],
+        "ans": "B",
+        "topic": "Optics"
+      },
+      {
+        "q": "Which of the following phenomena is explained by modern physics?",
+        "opts": [
+          "A. Photoelectric effect",
+          "B. Newton's laws of motion",
+          "C. Boyle's law",
+          "D. Archimedes' principle"
+        ],
+        "ans": "A",
+        "topic": "Modern Physics"
+      },
+      {
+        "q": "What is the process by which a heavy nucleus splits into two or more lighter nuclei called?",
+        "opts": [
+          "A. Fusion",
+          "B. Fission",
+          "C. Radioactivity",
+          "D. Decay"
+        ],
+        "ans": "B",
+        "topic": "Nuclear"
+      },
+      {
+        "q": "In nuclear physics, what is the term used to describe the time taken for half of a sample of radioactive material to decay?",
+        "opts": [
+          "A. Decay constant",
+          "B. Half-life",
+          "C. Activity",
+          "D. Binding energy"
+        ],
+        "ans": "B",
+        "topic": "Nuclear"
+      },
+      {
+        "q": "In electrodynamics, what does Faraday's law of electromagnetic induction state?",
+        "opts": [
+          "A. The induced electromotive force (emf) in a closed circuit is equal to the rate of change of magnetic flux through the circuit.",
+          "B. The induced current in a closed circuit is directly proportional to the resistance of the circuit.",
+          "C. The induced magnetic field in a closed circuit is inversely proportional to the number of loops in the circuit.",
+          "D. The induced voltage in a closed circuit is constant regardless of the magnetic field changes."
+        ],
+        "ans": "A",
+        "topic": "Electrodynamics"
+      },
+      {
+        "q": "Which of the following best describes total internal reflection in optics?",
+        "opts": [
+          "A. Light passing from a medium with a higher refractive index to a lower refractive index is reflected back into the higher refractive index medium.",
+          "B. Light passing from a medium with a lower refractive index to a higher refractive index is refracted away from the normal.",
+          "C. Light passing from a medium with a higher refractive index to a lower refractive index is refracted towards the normal.",
+          "D. Light passing from a medium with a lower refractive index to a higher refractive index is absorbed by the interface."
+        ],
+        "ans": "A",
+        "topic": "Optics"
+      },
+      {
+        "q": "Which of the following phenomena is a key aspect of modern physics?",
+        "opts": [
+          "A. Newton's laws of motion",
+          "B. Kepler's laws of planetary motion",
+          "C. Quantum mechanics",
+          "D. Laws of thermodynamics"
+        ],
+        "ans": "C",
+        "topic": "Modern Physics"
+      },
+      {
+        "q": "What process is responsible for the energy production in the sun and other stars?",
+        "opts": [
+          "A. Nuclear fission",
+          "B. Nuclear fusion",
+          "C. Radioactive decay",
+          "D. Nuclear transmutation"
+        ],
+        "ans": "B",
+        "topic": "Nuclear"
+      },
+      {
+        "q": "In nuclear physics, what is the term used to describe the spontaneous emission of particles or energy from an unstable atomic nucleus?",
+        "opts": [
+          "A. Nuclear fusion",
+          "B. Nuclear fission",
+          "C. Radioactive decay",
+          "D. Nuclear transmutation"
+        ],
+        "ans": "C",
+        "topic": "Nuclear"
+      },
+      {
+        "q": "In electrodynamics, what is the SI unit of electric current?",
+        "opts": [
+          "A. Ampere",
+          "B. Joule",
+          "C. Volt",
+          "D. Ohm"
+        ],
+        "ans": "A",
+        "topic": "Electrodynamics"
+      },
+      {
+        "q": "Which of the following optical devices is used to correct farsightedness?",
+        "opts": [
+          "A. Concave lens",
+          "B. Convex lens",
+          "C. Microscope",
+          "D. Telescope"
+        ],
+        "ans": "B",
+        "topic": "Optics"
+      },
+      {
+        "q": "Which of the following is a phenomenon of modern physics that describes the behavior of particles at the quantum level?",
+        "opts": [
+          "A. Special relativity",
+          "B. Quantum mechanics",
+          "C. General relativity",
+          "D. Newtonian mechanics"
+        ],
+        "ans": "B",
+        "topic": "Modern Physics"
+      },
+      {
+        "q": "In nuclear physics, what is the process by which a heavy nucleus splits into two or more lighter nuclei?",
+        "opts": [
+          "A. Nuclear fusion",
+          "B. Nuclear fission",
+          "C. Radioactive decay",
+          "D. Nuclear transmutation"
+        ],
+        "ans": "B",
+        "topic": "Nuclear"
+      },
+      {
+        "q": "What is the SI unit of radioactivity in nuclear physics?",
+        "opts": [
+          "A. Becquerel",
+          "B. Curie",
+          "C. Gray",
+          "D. Sievert"
+        ],
+        "ans": "A",
+        "topic": "Nuclear"
+      }
+    ],
+    "diag_score": 20,
+    "learning_path": [
+      "Optics",
+      "Modern Physics",
+      "Nuclear",
+      "Electrodynamics"
+    ],
+    "strengths": [],
+    "weaknesses": [
+      "Electrodynamics",
+      "Optics",
+      "Modern Physics",
+      "Nuclear"
+    ]
+  },
+  "Preethi": {
+    "class_level": "8th",
+    "diag_done": true,
+    "diag_questions": [
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "opts": [
+          "A. Force",
+          "B. Velocity",
+          "C. Acceleration",
+          "D. Displacement"
+        ],
+        "ans": "B",
+        "topic": "Motion"
+      },
+      {
+        "q": "What causes an object to accelerate?",
+        "opts": [
+          "A. Velocity",
+          "B. Force",
+          "C. Mass",
+          "D. Distance"
+        ],
+        "ans": "B",
+        "topic": "Force"
+      },
+      {
+        "q": "What is the force of gravity acting on an object with a mass of 10 kg?",
+        "opts": [
+          "A. 9.8 N",
+          "B. 10 N",
+          "C. 98 N",
+          "D. 100 N"
+        ],
+        "ans": "A",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "Which type of wave requires a medium to travel through?",
+        "opts": [
+          "A. Electromagnetic wave",
+          "B. Sound wave",
+          "C. Light wave",
+          "D. Radio wave"
+        ],
+        "ans": "B",
+        "topic": "Sound"
+      },
+      {
+        "q": "What is the speed of sound in air at room temperature?",
+        "opts": [
+          "A. 343 m/s",
+          "B. 300,000 km/s",
+          "C. 1000 m/s",
+          "D. 1500 m/s"
+        ],
+        "ans": "A",
+        "topic": "Sound"
+      },
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "opts": [
+          "A. Force",
+          "B. Velocity",
+          "C. Acceleration",
+          "D. Distance"
+        ],
+        "ans": "D",
+        "topic": "Motion"
+      },
+      {
+        "q": "What causes an object to accelerate?",
+        "opts": [
+          "A. Force",
+          "B. Velocity",
+          "C. Mass",
+          "D. Distance"
+        ],
+        "ans": "A",
+        "topic": "Force"
+      },
+      {
+        "q": "What force keeps planets in orbit around the sun?",
+        "opts": [
+          "A. Gravitational force",
+          "B. Magnetic force",
+          "C. Frictional force",
+          "D. Tension force"
+        ],
+        "ans": "A",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "How does sound travel through a medium?",
+        "opts": [
+          "A. Through electromagnetic waves",
+          "B. Through mechanical waves",
+          "C. Through gravitational waves",
+          "D. Through frictional waves"
+        ],
+        "ans": "B",
+        "topic": "Sound"
+      },
+      {
+        "q": "Which of the following is a unit of force?",
+        "opts": [
+          "A. Joule",
+          "B. Newton",
+          "C. Watt",
+          "D. Volt"
+        ],
+        "ans": "B",
+        "topic": "Force"
+      },
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "opts": [
+          "A. Force",
+          "B. Velocity",
+          "C. Acceleration",
+          "D. Displacement"
+        ],
+        "ans": "B",
+        "topic": "Motion"
+      },
+      {
+        "q": "What is the SI unit of force?",
+        "opts": [
+          "A. Newton",
+          "B. Joule",
+          "C. Watt",
+          "D. Pascal"
+        ],
+        "ans": "A",
+        "topic": "Force"
+      },
+      {
+        "q": "Which of the following is NOT a fundamental force in nature?",
+        "opts": [
+          "A. Gravitational force",
+          "B. Electromagnetic force",
+          "C. Strong nuclear force",
+          "D. Frictional force"
+        ],
+        "ans": "D",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "Sound waves are an example of which type of wave?",
+        "opts": [
+          "A. Transverse wave",
+          "B. Longitudinal wave",
+          "C. Electromagnetic wave",
+          "D. Standing wave"
+        ],
+        "ans": "B",
+        "topic": "Sound"
+      },
+      {
+        "q": "The force of gravity between two objects depends on which of the following factors?",
+        "opts": [
+          "A. Mass of the objects and distance between them",
+          "B. Velocity of the objects and time of interaction",
+          "C. Color of the objects and material composition",
+          "D. Shape of the objects and temperature difference"
+        ],
+        "ans": "A",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "opts": [
+          "A. Force",
+          "B. Velocity",
+          "C. Acceleration",
+          "D. Displacement"
+        ],
+        "ans": "B",
+        "topic": "Motion"
+      },
+      {
+        "q": "What type of force keeps planets in orbit around the sun?",
+        "opts": [
+          "A. Frictional force",
+          "B. Gravitational force",
+          "C. Electrostatic force",
+          "D. Magnetic force"
+        ],
+        "ans": "B",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "The loudness of sound is measured in:",
+        "opts": [
+          "A. Hertz",
+          "B. Decibels",
+          "C. Watts",
+          "D. Amperes"
+        ],
+        "ans": "B",
+        "topic": "Sound"
+      },
+      {
+        "q": "Which of the following is not a unit of force?",
+        "opts": [
+          "A. Newton",
+          "B. Dyne",
+          "C. Joule",
+          "D. Pound"
+        ],
+        "ans": "C",
+        "topic": "Force"
+      },
+      {
+        "q": "An object is in motion if it is:",
+        "opts": [
+          "A. At rest",
+          "B. Changing direction",
+          "C. Changing speed",
+          "D. All of the above"
+        ],
+        "ans": "C",
+        "topic": "Motion"
+      },
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "opts": [
+          "A. Force",
+          "B. Velocity",
+          "C. Acceleration",
+          "D. Distance"
+        ],
+        "ans": "D",
+        "topic": "Motion"
+      },
+      {
+        "q": "The force required to keep an object moving in a circle is called:",
+        "opts": [
+          "A. Frictional force",
+          "B. Tension force",
+          "C. Centripetal force",
+          "D. Gravitational force"
+        ],
+        "ans": "C",
+        "topic": "Force"
+      },
+      {
+        "q": "What is the SI unit of force?",
+        "opts": [
+          "A. Newton",
+          "B. Joule",
+          "C. Watt",
+          "D. Pascal"
+        ],
+        "ans": "A",
+        "topic": "Force"
+      },
+      {
+        "q": "What is the acceleration due to gravity on Earth?",
+        "opts": [
+          "A. 9.8 m/s^2",
+          "B. 6.7 m/s^2",
+          "C. 5.2 m/s^2",
+          "D. 12.3 m/s^2"
+        ],
+        "ans": "A",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "Sound travels fastest in which of the following mediums?",
+        "opts": [
+          "A. Air",
+          "B. Water",
+          "C. Steel",
+          "D. Vacuum"
+        ],
+        "ans": "C",
+        "topic": "Sound"
+      },
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "opts": [
+          "A. Force",
+          "B. Velocity",
+          "C. Acceleration",
+          "D. Displacement"
+        ],
+        "ans": "B",
+        "topic": "Motion"
+      },
+      {
+        "q": "What is the SI unit of force?",
+        "opts": [
+          "A. Newton",
+          "B. Joule",
+          "C. Watt",
+          "D. Pascal"
+        ],
+        "ans": "A",
+        "topic": "Force"
+      },
+      {
+        "q": "What force keeps objects in orbit around the Earth?",
+        "opts": [
+          "A. Gravitational force",
+          "B. Frictional force",
+          "C. Magnetic force",
+          "D. Tension force"
+        ],
+        "ans": "A",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "Which type of wave requires a medium to travel through?",
+        "opts": [
+          "A. Longitudinal wave",
+          "B. Transverse wave",
+          "C. Electromagnetic wave",
+          "D. Mechanical wave"
+        ],
+        "ans": "D",
+        "topic": "Sound"
+      },
+      {
+        "q": "What is the speed of sound in air at room temperature?",
+        "opts": [
+          "A. 343 m/s",
+          "B. 300,000 km/s",
+          "C. 186,282 mi/s",
+          "D. 1,000 ft/s"
+        ],
+        "ans": "A",
+        "topic": "Sound"
+      },
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "opts": [
+          "A. Force",
+          "B. Velocity",
+          "C. Acceleration",
+          "D. Distance"
+        ],
+        "ans": "D",
+        "topic": "Motion"
+      },
+      {
+        "q": "What is the SI unit of force?",
+        "opts": [
+          "A. Newton",
+          "B. Joule",
+          "C. Watt",
+          "D. Pascal"
+        ],
+        "ans": "A",
+        "topic": "Force"
+      },
+      {
+        "q": "Which force holds the planets in their orbits around the sun?",
+        "opts": [
+          "A. Gravitational force",
+          "B. Electrostatic force",
+          "C. Magnetic force",
+          "D. Frictional force"
+        ],
+        "ans": "A",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "Sound waves are an example of which type of wave?",
+        "opts": [
+          "A. Transverse wave",
+          "B. Longitudinal wave",
+          "C. Electromagnetic wave",
+          "D. Mechanical wave"
+        ],
+        "ans": "B",
+        "topic": "Sound"
+      },
+      {
+        "q": "The speed of sound in air at room temperature is approximately:",
+        "opts": [
+          "A. 343 m/s",
+          "B. 1500 m/s",
+          "C. 299,792,458 m/s",
+          "D. 0 m/s"
+        ],
+        "ans": "A",
+        "topic": "Sound"
+      },
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "opts": [
+          "A. Force",
+          "B. Velocity",
+          "C. Acceleration",
+          "D. Distance"
+        ],
+        "ans": "D",
+        "topic": "Motion"
+      },
+      {
+        "q": "What is the SI unit of force?",
+        "opts": [
+          "A. Newton",
+          "B. Joule",
+          "C. Watt",
+          "D. Pascal"
+        ],
+        "ans": "A",
+        "topic": "Force"
+      },
+      {
+        "q": "What force keeps the planets in orbit around the sun?",
+        "opts": [
+          "A. Electromagnetic force",
+          "B. Gravitational force",
+          "C. Nuclear force",
+          "D. Frictional force"
+        ],
+        "ans": "B",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "Sound waves cannot travel through which of the following mediums?",
+        "opts": [
+          "A. Solid",
+          "B. Liquid",
+          "C. Gas",
+          "D. Vacuum"
+        ],
+        "ans": "D",
+        "topic": "Sound"
+      },
+      {
+        "q": "Which of the following properties of sound waves determines pitch?",
+        "opts": [
+          "A. Amplitude",
+          "B. Frequency",
+          "C. Wavelength",
+          "D. Speed"
+        ],
+        "ans": "B",
+        "topic": "Sound"
+      },
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "opts": [
+          "A. Force",
+          "B. Velocity",
+          "C. Acceleration",
+          "D. Distance"
+        ],
+        "ans": "D",
+        "topic": "Motion"
+      },
+      {
+        "q": "What is the SI unit of force?",
+        "opts": [
+          "A. Newton",
+          "B. Joule",
+          "C. Watt",
+          "D. Pascal"
+        ],
+        "ans": "A",
+        "topic": "Force"
+      },
+      {
+        "q": "What force keeps the planets in orbit around the sun?",
+        "opts": [
+          "A. Electrostatic force",
+          "B. Magnetic force",
+          "C. Gravitational force",
+          "D. Frictional force"
+        ],
+        "ans": "C",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "Sound waves are an example of which type of wave?",
+        "opts": [
+          "A. Transverse wave",
+          "B. Longitudinal wave",
+          "C. Electromagnetic wave",
+          "D. Standing wave"
+        ],
+        "ans": "B",
+        "topic": "Sound"
+      },
+      {
+        "q": "Which property of a sound wave determines its pitch?",
+        "opts": [
+          "A. Amplitude",
+          "B. Frequency",
+          "C. Wavelength",
+          "D. Speed"
+        ],
+        "ans": "B",
+        "topic": "Sound"
+      },
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "opts": [
+          "A. Force",
+          "B. Velocity",
+          "C. Acceleration",
+          "D. Displacement"
+        ],
+        "ans": "B",
+        "topic": "Motion"
+      },
+      {
+        "q": "What causes an object to accelerate?",
+        "opts": [
+          "A. Gravity",
+          "B. Friction",
+          "C. Inertia",
+          "D. Force"
+        ],
+        "ans": "D",
+        "topic": "Force"
+      },
+      {
+        "q": "What force keeps the planets in orbit around the sun?",
+        "opts": [
+          "A. Magnetic force",
+          "B. Electrostatic force",
+          "C. Gravitational force",
+          "D. Nuclear force"
+        ],
+        "ans": "C",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "Which of the following waves require a medium to travel through?",
+        "opts": [
+          "A. Electromagnetic waves",
+          "B. Sound waves",
+          "C. Light waves",
+          "D. Radio waves"
+        ],
+        "ans": "B",
+        "topic": "Sound"
+      },
+      {
+        "q": "How does the pitch of a sound wave change if the frequency increases?",
+        "opts": [
+          "A. The pitch decreases",
+          "B. The pitch remains the same",
+          "C. The pitch increases",
+          "D. The pitch becomes softer"
+        ],
+        "ans": "C",
+        "topic": "Sound"
+      }
+    ],
+    "diag_score": 17,
+    "learning_path": [
+      "Motion",
+      "Sound",
+      "Gravitation",
+      "Force"
+    ],
+    "strengths": [],
+    "weaknesses": [
+      "Motion",
+      "Force",
+      "Gravitation",
+      "Sound"
+    ]
+  },
+  "Latha": {
+    "class_level": "10th",
+    "diag_done": true,
+    "diag_questions": [
+      {
+        "q": "Which of the following is a form of electromagnetic radiation?",
+        "opts": [
+          "A. Sound waves",
+          "B. X-rays",
+          "C. Pressure waves",
+          "D. Heat waves"
+        ],
+        "ans": "B",
+        "topic": "Light"
+      },
+      {
+        "q": "What is the SI unit of electric current?",
+        "opts": [
+          "A. Ampere",
+          "B. Volt",
+          "C. Ohm",
+          "D. Joule"
+        ],
+        "ans": "A",
+        "topic": "Electricity"
+      },
+      {
+        "q": "Which of the following is not a property of magnets?",
+        "opts": [
+          "A. Attraction",
+          "B. Repulsion",
+          "C. Conductivity",
+          "D. Alignment"
+        ],
+        "ans": "C",
+        "topic": "Magnetism"
+      },
+      {
+        "q": "What is the SI unit of heat?",
+        "opts": [
+          "A. Kelvin",
+          "B. Joule",
+          "C. Watt",
+          "D. Pascal"
+        ],
+        "ans": "B",
+        "topic": "Heat"
+      },
+      {
+        "q": "Which color of light has the longest wavelength?",
+        "opts": [
+          "A. Red",
+          "B. Blue",
+          "C. Green",
+          "D. Violet"
+        ],
+        "ans": "A",
+        "topic": "Light"
+      },
+      {
+        "q": "Which of the following is a form of electromagnetic radiation?",
+        "opts": [
+          "A. Sound waves",
+          "B. X-rays",
+          "C. Pressure waves",
+          "D. Mechanical waves"
+        ],
+        "ans": "B",
+        "topic": "Light"
+      },
+      {
+        "q": "What is the SI unit of electric current?",
+        "opts": [
+          "A. Ampere",
+          "B. Volt",
+          "C. Ohm",
+          "D. Watt"
+        ],
+        "ans": "A",
+        "topic": "Electricity"
+      },
+      {
+        "q": "Which of the following is a property of magnets?",
+        "opts": [
+          "A. They attract only non-magnetic materials",
+          "B. They repel all materials",
+          "C. They have two poles, north and south",
+          "D. They do not have any effect on other materials"
+        ],
+        "ans": "C",
+        "topic": "Magnetism"
+      },
+      {
+        "q": "Which law states that the total energy in a closed system remains constant?",
+        "opts": [
+          "A. First Law of Thermodynamics",
+          "B. Second Law of Thermodynamics",
+          "C. Law of Conservation of Energy",
+          "D. Newton's Third Law"
+        ],
+        "ans": "C",
+        "topic": "Heat"
+      },
+      {
+        "q": "What is the unit of measurement for temperature in the Kelvin scale?",
+        "opts": [
+          "A. Joule",
+          "B. Celsius",
+          "C. Kelvin",
+          "D. Fahrenheit"
+        ],
+        "ans": "C",
+        "topic": "Heat"
+      },
+      {
+        "q": "Which of the following is a form of electromagnetic radiation?",
+        "opts": [
+          "A. Sound waves",
+          "B. X-rays",
+          "C. Seismic waves",
+          "D. Water waves"
+        ],
+        "ans": "B",
+        "topic": "Light"
+      },
+      {
+        "q": "Which of the following is not a unit of electric current?",
+        "opts": [
+          "A. Ampere",
+          "B. Volt",
+          "C. Ohm",
+          "D. Coulomb"
+        ],
+        "ans": "B",
+        "topic": "Electricity"
+      },
+      {
+        "q": "What type of material can be magnetized?",
+        "opts": [
+          "A. Wood",
+          "B. Plastic",
+          "C. Iron",
+          "D. Glass"
+        ],
+        "ans": "C",
+        "topic": "Magnetism"
+      },
+      {
+        "q": "Which of the following is a unit of heat energy?",
+        "opts": [
+          "A. Joule",
+          "B. Newton",
+          "C. Watt",
+          "D. Pascal"
+        ],
+        "ans": "A",
+        "topic": "Heat"
+      },
+      {
+        "q": "Which of the following statements is true about the relationship between temperature and heat?",
+        "opts": [
+          "A. Temperature and heat are the same thing",
+          "B. Heat is a measure of the average kinetic energy of particles in a substance",
+          "C. Temperature is a measure of the total energy in a substance",
+          "D. Heat is measured in Kelvin"
+        ],
+        "ans": "B",
+        "topic": "Heat"
+      },
+      {
+        "q": "Which of the following is not a form of electromagnetic radiation?",
+        "opts": [
+          "A. X-rays",
+          "B. Ultraviolet light",
+          "C. Sound waves",
+          "D. Infrared radiation"
+        ],
+        "ans": "C",
+        "topic": "Light"
+      },
+      {
+        "q": "What is the SI unit of electric current?",
+        "opts": [
+          "A. Ampere",
+          "B. Volt",
+          "C. Ohm",
+          "D. Watt"
+        ],
+        "ans": "A",
+        "topic": "Electricity"
+      },
+      {
+        "q": "What property of an object determines how much it will be affected by a magnetic field?",
+        "opts": [
+          "A. Mass",
+          "B. Charge",
+          "C. Magnetic moment",
+          "D. Volume"
+        ],
+        "ans": "C",
+        "topic": "Magnetism"
+      },
+      {
+        "q": "Which of the following is a measure of the average kinetic energy of the particles in a substance?",
+        "opts": [
+          "A. Temperature",
+          "B. Heat capacity",
+          "C. Specific heat",
+          "D. Thermal conductivity"
+        ],
+        "ans": "A",
+        "topic": "Heat"
+      },
+      {
+        "q": "What is the unit of measurement for magnetic field strength?",
+        "opts": [
+          "A. Tesla",
+          "B. Joule",
+          "C. Newton",
+          "D. Watt"
+        ],
+        "ans": "A",
+        "topic": "Magnetism"
+      },
+      {
+        "q": "Which of the following is a form of electromagnetic radiation?",
+        "opts": [
+          "A. Sound waves",
+          "B. X-rays",
+          "C. Alpha particles",
+          "D. Neutrons"
+        ],
+        "ans": "B",
+        "topic": "Light"
+      },
+      {
+        "q": "What is the SI unit of electric current?",
+        "opts": [
+          "A. Ampere",
+          "B. Volt",
+          "C. Ohm",
+          "D. Watt"
+        ],
+        "ans": "A",
+        "topic": "Electricity"
+      },
+      {
+        "q": "Which of the following is not a property of magnets?",
+        "opts": [
+          "A. Attraction",
+          "B. Repulsion",
+          "C. Conductivity",
+          "D. Alignment"
+        ],
+        "ans": "C",
+        "topic": "Magnetism"
+      },
+      {
+        "q": "Which law of thermodynamics states that energy cannot be created or destroyed, only transferred or converted?",
+        "opts": [
+          "A. Zeroth law",
+          "B. First law",
+          "C. Second law",
+          "D. Third law"
+        ],
+        "ans": "B",
+        "topic": "Heat"
+      },
+      {
+        "q": "What is the unit of measurement for heat energy?",
+        "opts": [
+          "A. Joule",
+          "B. Watt",
+          "C. Newton",
+          "D. Pascal"
+        ],
+        "ans": "A",
+        "topic": "Heat"
+      },
+      {
+        "q": "Which of the following best describes the behavior of light?",
+        "opts": [
+          "A. Light travels faster in air than in water",
+          "B. Light can be reflected off a smooth surface",
+          "C. Light is a form of sound wave",
+          "D. Light is not affected by gravity"
+        ],
+        "ans": "B",
+        "topic": "Light"
+      },
+      {
+        "q": "Which of the following is a unit of electric current?",
+        "opts": [
+          "A. Joule",
+          "B. Watt",
+          "C. Ampere",
+          "D. Volt"
+        ],
+        "ans": "C",
+        "topic": "Electricity"
+      },
+      {
+        "q": "What type of material is attracted to a magnet?",
+        "opts": [
+          "A. Wood",
+          "B. Plastic",
+          "C. Iron",
+          "D. Glass"
+        ],
+        "ans": "C",
+        "topic": "Magnetism"
+      },
+      {
+        "q": "How is heat transferred through a vacuum?",
+        "opts": [
+          "A. Conduction",
+          "B. Convection",
+          "C. Radiation",
+          "D. Insulation"
+        ],
+        "ans": "C",
+        "topic": "Heat"
+      },
+      {
+        "q": "Which of the following is a unit of power consumption?",
+        "opts": [
+          "A. Ohm",
+          "B. Watt",
+          "C. Volt",
+          "D. Ampere"
+        ],
+        "ans": "B",
+        "topic": "Electricity"
+      },
+      {
+        "q": "What is the speed of light in a vacuum?",
+        "opts": [
+          "A. 300,000 km/s",
+          "B. 300,000 m/s",
+          "C. 3,000,000 km/s",
+          "D. 3,000,000 m/s"
+        ],
+        "ans": "A",
+        "topic": "Light"
+      },
+      {
+        "q": "Which of the following is a unit of electric current?",
+        "opts": [
+          "A. Volt",
+          "B. Ohm",
+          "C. Ampere",
+          "D. Watt"
+        ],
+        "ans": "C",
+        "topic": "Electricity"
+      },
+      {
+        "q": "What property of an object determines how much it will be affected by a magnetic field?",
+        "opts": [
+          "A. Charge",
+          "B. Mass",
+          "C. Electric field",
+          "D. Magnetic moment"
+        ],
+        "ans": "D",
+        "topic": "Magnetism"
+      },
+      {
+        "q": "Which of the following is the best conductor of heat?",
+        "opts": [
+          "A. Iron",
+          "B. Copper",
+          "C. Wood",
+          "D. Glass"
+        ],
+        "ans": "B",
+        "topic": "Heat"
+      },
+      {
+        "q": "What type of energy is stored in a battery?",
+        "opts": [
+          "A. Mechanical",
+          "B. Electrical",
+          "C. Thermal",
+          "D. Nuclear"
+        ],
+        "ans": "B",
+        "topic": "Electricity"
+      },
+      {
+        "q": "What is the speed of light in a vacuum?",
+        "opts": [
+          "A. 300,000 km/s",
+          "B. 500,000 km/s",
+          "C. 700,000 km/s",
+          "D. 1,000,000 km/s"
+        ],
+        "ans": "A",
+        "topic": "Light"
+      },
+      {
+        "q": "What is the SI unit of electric current?",
+        "opts": [
+          "A. Ampere",
+          "B. Volt",
+          "C. Ohm",
+          "D. Watt"
+        ],
+        "ans": "A",
+        "topic": "Electricity"
+      },
+      {
+        "q": "What is the magnetic field produced by a current-carrying wire called?",
+        "opts": [
+          "A. Electric field",
+          "B. Magnetic field",
+          "C. Gravitational field",
+          "D. Electromagnetic field"
+        ],
+        "ans": "B",
+        "topic": "Magnetism"
+      },
+      {
+        "q": "Which of the following materials is a good conductor of heat?",
+        "opts": [
+          "A. Wood",
+          "B. Plastic",
+          "C. Metal",
+          "D. Glass"
+        ],
+        "ans": "C",
+        "topic": "Heat"
+      },
+      {
+        "q": "What is the unit of measurement for heat energy?",
+        "opts": [
+          "A. Kelvin",
+          "B. Joule",
+          "C. Watt",
+          "D. Pascal"
+        ],
+        "ans": "B",
+        "topic": "Heat"
+      },
+      {
+        "q": "Which of the following is not a form of electromagnetic radiation?",
+        "opts": [
+          "A. Gamma rays",
+          "B. X-rays",
+          "C. Sound waves",
+          "D. Ultraviolet rays"
+        ],
+        "ans": "C",
+        "topic": "Light"
+      },
+      {
+        "q": "Which type of current flows in only one direction?",
+        "opts": [
+          "A. Alternating current",
+          "B. Direct current",
+          "C. Static current",
+          "D. Magnetic current"
+        ],
+        "ans": "B",
+        "topic": "Electricity"
+      },
+      {
+        "q": "Which of the following is not a property of magnets?",
+        "opts": [
+          "A. Attraction to iron",
+          "B. Repulsion of like poles",
+          "C. Ability to conduct electricity",
+          "D. Creation of a magnetic field"
+        ],
+        "ans": "C",
+        "topic": "Magnetism"
+      },
+      {
+        "q": "Which law states that energy cannot be created or destroyed, only transferred or converted?",
+        "opts": [
+          "A. Newton's law of motion",
+          "B. Ohm's law",
+          "C. Law of conservation of energy",
+          "D. Boyle's law"
+        ],
+        "ans": "C",
+        "topic": "Heat"
+      },
+      {
+        "q": "Which of the following is a unit of measurement for temperature?",
+        "opts": [
+          "A. Ampere",
+          "B. Newton",
+          "C. Kelvin",
+          "D. Joule"
+        ],
+        "ans": "C",
+        "topic": "Heat"
+      },
+      {
+        "q": "Which of the following is a form of electromagnetic radiation?",
+        "opts": [
+          "A. Sound waves",
+          "B. X-rays",
+          "C. Water waves",
+          "D. Seismic waves"
+        ],
+        "ans": "B",
+        "topic": "Light"
+      },
+      {
+        "q": "What is the SI unit of electric current?",
+        "opts": [
+          "A. Ampere",
+          "B. Ohm",
+          "C. Volt",
+          "D. Watt"
+        ],
+        "ans": "A",
+        "topic": "Electricity"
+      },
+      {
+        "q": "What is the force that holds magnets together or repels them from each other?",
+        "opts": [
+          "A. Gravitational force",
+          "B. Electromagnetic force",
+          "C. Nuclear force",
+          "D. Frictional force"
+        ],
+        "ans": "B",
+        "topic": "Magnetism"
+      },
+      {
+        "q": "Which of the following is a measure of the average kinetic energy of the particles in a substance?",
+        "opts": [
+          "A. Temperature",
+          "B. Heat",
+          "C. Thermal energy",
+          "D. Conduction"
+        ],
+        "ans": "A",
+        "topic": "Heat"
+      },
+      {
+        "q": "Which of the following is a good conductor of electricity?",
+        "opts": [
+          "A. Rubber",
+          "B. Glass",
+          "C. Copper",
+          "D. Plastic"
+        ],
+        "ans": "C",
+        "topic": "Electricity"
+      }
+    ],
+    "diag_score": 14,
+    "learning_path": [
+      "Magnetism",
+      "Heat",
+      "Light",
+      "Electricity"
+    ],
+    "strengths": [],
+    "weaknesses": [
+      "Light",
+      "Electricity",
+      "Magnetism",
+      "Heat"
+    ]
+  },
+  "Raja": {
+    "class_level": "9th",
+    "diag_done": true,
+    "diag_questions": [
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "opts": [
+          "A. Velocity",
+          "B. Acceleration",
+          "C. Distance",
+          "D. Force"
+        ],
+        "ans": "C",
+        "topic": "Motion"
+      },
+      {
+        "q": "What is the formula for gravitational force between two objects?",
+        "opts": [
+          "A. F = G(m1 + m2) / r^2",
+          "B. F = G(m1 * m2) / r^2",
+          "C. F = G(m1 + m2) / r",
+          "D. F = G(m1 * m2) / r"
+        ],
+        "ans": "B",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "Which of the following is a unit of work?",
+        "opts": [
+          "A. Joule",
+          "B. Newton",
+          "C. Watt",
+          "D. Pascal"
+        ],
+        "ans": "A",
+        "topic": "Work"
+      },
+      {
+        "q": "Which of the following is a form of potential energy?",
+        "opts": [
+          "A. Kinetic energy",
+          "B. Thermal energy",
+          "C. Chemical energy",
+          "D. Electrical energy"
+        ],
+        "ans": "C",
+        "topic": "Energy"
+      },
+      {
+        "q": "What is the law of conservation of energy?",
+        "opts": [
+          "A. Energy cannot be created or destroyed, only transferred or transformed",
+          "B. Energy is constantly increasing in the universe",
+          "C. Energy is only conserved in closed systems",
+          "D. Energy can be created out of nothing"
+        ],
+        "ans": "A",
+        "topic": "Energy"
+      },
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "opts": [
+          "A. Velocity",
+          "B. Acceleration",
+          "C. Distance",
+          "D. Force"
+        ],
+        "ans": "C",
+        "topic": "Motion"
+      },
+      {
+        "q": "What is the SI unit of work?",
+        "opts": [
+          "A. Joule",
+          "B. Newton",
+          "C. Watt",
+          "D. Pascal"
+        ],
+        "ans": "A",
+        "topic": "Work"
+      },
+      {
+        "q": "According to Newton's law of gravitation, the force of attraction between two objects is directly proportional to:",
+        "opts": [
+          "A. The product of their masses",
+          "B. The square of the distance between them",
+          "C. The sum of their masses",
+          "D. The cube of the distance between them"
+        ],
+        "ans": "A",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "Which of the following is a conservative force?",
+        "opts": [
+          "A. Friction",
+          "B. Tension in a rope",
+          "C. Air resistance",
+          "D. Normal force"
+        ],
+        "ans": "B",
+        "topic": "Energy"
+      },
+      {
+        "q": "The total mechanical energy of an object is the sum of its:",
+        "opts": [
+          "A. Kinetic energy and potential energy",
+          "B. Gravitational potential energy and elastic potential energy",
+          "C. Kinetic energy and thermal energy",
+          "D. Potential energy and thermal energy"
+        ],
+        "ans": "A",
+        "topic": "Energy"
+      },
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "opts": [
+          "A. Velocity",
+          "B. Acceleration",
+          "C. Distance",
+          "D. Force"
+        ],
+        "ans": "C",
+        "topic": "Motion"
+      },
+      {
+        "q": "What is the SI unit of gravitational force?",
+        "opts": [
+          "A. Newton",
+          "B. Joule",
+          "C. Watt",
+          "D. Pascal"
+        ],
+        "ans": "A",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "Which of the following is NOT a form of potential energy?",
+        "opts": [
+          "A. Gravitational potential energy",
+          "B. Kinetic energy",
+          "C. Elastic potential energy",
+          "D. Chemical potential energy"
+        ],
+        "ans": "B",
+        "topic": "Energy"
+      },
+      {
+        "q": "The work done by a force is defined as the product of the force and the:",
+        "opts": [
+          "A. Distance moved in the direction of the force",
+          "B. Time taken to do the work",
+          "C. Acceleration of the object",
+          "D. Mass of the object"
+        ],
+        "ans": "A",
+        "topic": "Work"
+      },
+      {
+        "q": "Which of the following is a conservative force?",
+        "opts": [
+          "A. Friction",
+          "B. Tension in a string",
+          "C. Drag force",
+          "D. Normal force"
+        ],
+        "ans": "B",
+        "topic": "Energy"
+      },
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "opts": [
+          "A. Velocity",
+          "B. Acceleration",
+          "C. Speed",
+          "D. Force"
+        ],
+        "ans": "C",
+        "topic": "Motion"
+      },
+      {
+        "q": "What is the SI unit of gravitational force?",
+        "opts": [
+          "A. Newton",
+          "B. Joule",
+          "C. Watt",
+          "D. Pascal"
+        ],
+        "ans": "A",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "Which of the following is a conservative force?",
+        "opts": [
+          "A. Friction",
+          "B. Gravity",
+          "C. Air resistance",
+          "D. Tension"
+        ],
+        "ans": "B",
+        "topic": "Work"
+      },
+      {
+        "q": "Which of the following is a form of potential energy?",
+        "opts": [
+          "A. Kinetic energy",
+          "B. Thermal energy",
+          "C. Mechanical energy",
+          "D. Gravitational potential energy"
+        ],
+        "ans": "D",
+        "topic": "Energy"
+      },
+      {
+        "q": "What is the work done when a force of 10 N is applied to move an object 5 meters?",
+        "opts": [
+          "A. 15 J",
+          "B. 50 J",
+          "C. 100 J",
+          "D. 500 J"
+        ],
+        "ans": "B",
+        "topic": "Work"
+      },
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "opts": [
+          "A. Velocity",
+          "B. Acceleration",
+          "C. Distance",
+          "D. Force"
+        ],
+        "ans": "C",
+        "topic": "Motion"
+      },
+      {
+        "q": "What is the SI unit of work?",
+        "opts": [
+          "A. Joule",
+          "B. Newton",
+          "C. Watt",
+          "D. Meter"
+        ],
+        "ans": "A",
+        "topic": "Work"
+      },
+      {
+        "q": "Which law states that every object in a state of uniform motion will remain in that state of motion unless an external force is applied to it?",
+        "opts": [
+          "A. Newton's First Law of Motion",
+          "B. Newton's Second Law of Motion",
+          "C. Newton's Third Law of Motion",
+          "D. Law of Gravitation"
+        ],
+        "ans": "A",
+        "topic": "Motion"
+      },
+      {
+        "q": "What is the formula to calculate gravitational force between two objects?",
+        "opts": [
+          "A. F = G(m1 + m2)/r^2",
+          "B. F = G(m1m2)/r",
+          "C. F = G(m1m2)/r^2",
+          "D. F = G(m1 + m2)/r"
+        ],
+        "ans": "C",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "Which of the following is a form of potential energy?",
+        "opts": [
+          "A. Kinetic energy",
+          "B. Thermal energy",
+          "C. Chemical energy",
+          "D. Nuclear energy"
+        ],
+        "ans": "C",
+        "topic": "Energy"
+      },
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "opts": [
+          "A. Velocity",
+          "B. Acceleration",
+          "C. Distance",
+          "D. Force"
+        ],
+        "ans": "C",
+        "topic": "Motion"
+      },
+      {
+        "q": "What is the SI unit of gravitational force?",
+        "opts": [
+          "A. Newton",
+          "B. Joule",
+          "C. Watt",
+          "D. Pascal"
+        ],
+        "ans": "A",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "Which of the following is a unit of work?",
+        "opts": [
+          "A. Joule",
+          "B. Newton",
+          "C. Watt",
+          "D. Pascal"
+        ],
+        "ans": "A",
+        "topic": "Work"
+      },
+      {
+        "q": "Which of the following is a form of potential energy?",
+        "opts": [
+          "A. Kinetic energy",
+          "B. Thermal energy",
+          "C. Gravitational potential energy",
+          "D. Electrical energy"
+        ],
+        "ans": "C",
+        "topic": "Energy"
+      },
+      {
+        "q": "The work done on an object is equal to the change in its:",
+        "opts": [
+          "A. Velocity",
+          "B. Acceleration",
+          "C. Position",
+          "D. Mass"
+        ],
+        "ans": "C",
+        "topic": "Work"
+      },
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "opts": [
+          "A. Velocity",
+          "B. Acceleration",
+          "C. Distance",
+          "D. Force"
+        ],
+        "ans": "C",
+        "topic": "Motion"
+      },
+      {
+        "q": "What is the SI unit of gravitational force?",
+        "opts": [
+          "A. Newton",
+          "B. Joule",
+          "C. Meter",
+          "D. Kilogram"
+        ],
+        "ans": "A",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "Which of the following is an example of potential energy?",
+        "opts": [
+          "A. A moving car",
+          "B. A stretched rubber band",
+          "C. A spinning top",
+          "D. A flying bird"
+        ],
+        "ans": "B",
+        "topic": "Energy"
+      },
+      {
+        "q": "Which of the following is a unit of work?",
+        "opts": [
+          "A. Joule",
+          "B. Newton",
+          "C. Meter per second",
+          "D. Kilogram"
+        ],
+        "ans": "A",
+        "topic": "Work"
+      },
+      {
+        "q": "What is the formula for calculating kinetic energy?",
+        "opts": [
+          "A. KE = mgh",
+          "B. KE = 1/2 mv^2",
+          "C. KE = Fd",
+          "D. KE = P/t"
+        ],
+        "ans": "B",
+        "topic": "Energy"
+      },
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "opts": [
+          "A. Velocity",
+          "B. Acceleration",
+          "C. Distance",
+          "D. Force"
+        ],
+        "ans": "C",
+        "topic": "Motion"
+      },
+      {
+        "q": "What is the SI unit of gravitational force?",
+        "opts": [
+          "A. Joule",
+          "B. Newton",
+          "C. Watt",
+          "D. Kilogram"
+        ],
+        "ans": "B",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "Which of the following is an example of potential energy?",
+        "opts": [
+          "A. A moving car",
+          "B. A stretched rubber band",
+          "C. A spinning top",
+          "D. A falling leaf"
+        ],
+        "ans": "B",
+        "topic": "Energy"
+      },
+      {
+        "q": "What is the formula for calculating work done?",
+        "opts": [
+          "A. W = Fd",
+          "B. W = F/a",
+          "C. W = ma",
+          "D. W = P/t"
+        ],
+        "ans": "A",
+        "topic": "Work"
+      },
+      {
+        "q": "Which of the following is a unit of energy?",
+        "opts": [
+          "A. Newton",
+          "B. Watt",
+          "C. Joule",
+          "D. Kilogram"
+        ],
+        "ans": "C",
+        "topic": "Energy"
+      },
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "opts": [
+          "A. Velocity",
+          "B. Acceleration",
+          "C. Distance",
+          "D. Force"
+        ],
+        "ans": "C",
+        "topic": "Motion"
+      },
+      {
+        "q": "What is the SI unit of gravitational force?",
+        "opts": [
+          "A. Newton",
+          "B. Joule",
+          "C. Watt",
+          "D. Pascal"
+        ],
+        "ans": "A",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "Which of the following is a form of potential energy?",
+        "opts": [
+          "A. Kinetic energy",
+          "B. Thermal energy",
+          "C. Gravitational potential energy",
+          "D. Electrical energy"
+        ],
+        "ans": "C",
+        "topic": "Energy"
+      },
+      {
+        "q": "If a force of 10 N is applied to move an object a distance of 5 m, what is the work done?",
+        "opts": [
+          "A. 2 J",
+          "B. 5 J",
+          "C. 10 J",
+          "D. 50 J"
+        ],
+        "ans": "D",
+        "topic": "Work"
+      },
+      {
+        "q": "Which of the following is a unit of energy?",
+        "opts": [
+          "A. Newton",
+          "B. Watt",
+          "C. Pascal",
+          "D. Coulomb"
+        ],
+        "ans": "B",
+        "topic": "Energy"
+      },
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "opts": [
+          "A. Velocity",
+          "B. Acceleration",
+          "C. Distance",
+          "D. Force"
+        ],
+        "ans": "C",
+        "topic": "Motion"
+      },
+      {
+        "q": "What is the SI unit for measuring work?",
+        "opts": [
+          "A. Joule",
+          "B. Newton",
+          "C. Watt",
+          "D. Pascal"
+        ],
+        "ans": "A",
+        "topic": "Work"
+      },
+      {
+        "q": "According to Newton's law of universal gravitation, the force of attraction between two objects is inversely proportional to the:",
+        "opts": [
+          "A. Square of the distance between them",
+          "B. Cube of the distance between them",
+          "C. Distance between them",
+          "D. Mass of the objects"
+        ],
+        "ans": "A",
+        "topic": "Gravitation"
+      },
+      {
+        "q": "Which of the following is a form of potential energy?",
+        "opts": [
+          "A. Kinetic energy",
+          "B. Thermal energy",
+          "C. Chemical energy",
+          "D. Mechanical energy"
+        ],
+        "ans": "C",
+        "topic": "Energy"
+      },
+      {
+        "q": "An object is lifted 5 meters off the ground. If the object has a mass of 10 kg, how much work is done against gravity?",
+        "opts": [
+          "A. 50 J",
+          "B. 100 J",
+          "C. 150 J",
+          "D. 200 J"
+        ],
+        "ans": "B",
+        "topic": "Work"
+      }
+    ],
+    "diag_score": 18,
+    "learning_path": [
+      "Motion",
+      "Energy",
+      "Work",
+      "Gravitation"
+    ],
+    "strengths": [],
+    "weaknesses": [
+      "Motion",
+      "Gravitation",
+      "Work",
+      "Energy"
+    ]
+  },
+  "Mallika": {
+    "class_level": "11th",
+    "diag_done": true,
+    "diag_questions": [
+      {
+        "q": "Which of the following is a scalar quantity in kinematics?",
+        "opts": [
+          "A. Velocity",
+          "B. Acceleration",
+          "C. Displacement",
+          "D. Force"
+        ],
+        "ans": "C",
+        "topic": "Kinematics"
+      },
+      {
+        "q": "In mechanics, what does Newton's second law state?",
+        "opts": [
+          "A. Force equals mass times acceleration",
+          "B. Force equals mass divided by acceleration",
+          "C. Force equals mass plus acceleration",
+          "D. Force equals mass minus acceleration"
+        ],
+        "ans": "A",
+        "topic": "Mechanics"
+      },
+      {
+        "q": "Which of the following is a unit of temperature in thermodynamics?",
+        "opts": [
+          "A. Joule",
+          "B. Newton",
+          "C. Kelvin",
+          "D. Watt"
+        ],
+        "ans": "C",
+        "topic": "Thermodynamics"
+      },
+      {
+        "q": "What type of wave requires a medium to travel through?",
+        "opts": [
+          "A. Transverse wave",
+          "B. Longitudinal wave",
+          "C. Electromagnetic wave",
+          "D. Mechanical wave"
+        ],
+        "ans": "D",
+        "topic": "Waves"
+      },
+      {
+        "q": "What is the formula for calculating the speed of a wave?",
+        "opts": [
+          "A. Speed = frequency x wavelength",
+          "B. Speed = amplitude x frequency",
+          "C. Speed = wavelength / frequency",
+          "D. Speed = wavelength x frequency"
+        ],
+        "ans": "A",
+        "topic": "Waves"
+      },
+      {
+        "q": "Which of the following equations represents the relationship between velocity, time, and acceleration in kinematics?",
+        "opts": [
+          "A. v = u + at",
+          "B. v = u + 2at",
+          "C. v = u + at^2",
+          "D. v = u + 1/2at^2"
+        ],
+        "ans": "A",
+        "topic": "Kinematics"
+      },
+      {
+        "q": "Which of the following is a unit of force in mechanics?",
+        "opts": [
+          "A. Joule",
+          "B. Watt",
+          "C. Newton",
+          "D. Pascal"
+        ],
+        "ans": "C",
+        "topic": "Mechanics"
+      },
+      {
+        "q": "According to the first law of thermodynamics, what happens to the total energy of a closed system?",
+        "opts": [
+          "A. It remains constant",
+          "B. It decreases",
+          "C. It increases",
+          "D. It fluctuates"
+        ],
+        "ans": "A",
+        "topic": "Thermodynamics"
+      },
+      {
+        "q": "Which of the following waves require a medium to travel through?",
+        "opts": [
+          "A. Electromagnetic waves",
+          "B. Sound waves",
+          "C. Light waves",
+          "D. X-rays"
+        ],
+        "ans": "B",
+        "topic": "Waves"
+      },
+      {
+        "q": "In the context of waves, what does the term \"amplitude\" refer to?",
+        "opts": [
+          "A. The distance between two consecutive crests",
+          "B. The number of waves passing a point in a given time",
+          "C. The height of a wave from the equilibrium position",
+          "D. The time taken for one complete wave cycle"
+        ],
+        "ans": "C",
+        "topic": "Waves"
+      },
+      {
+        "q": "Which of the following is a scalar quantity in kinematics?",
+        "opts": [
+          "A. Velocity",
+          "B. Acceleration",
+          "C. Distance",
+          "D. Force"
+        ],
+        "ans": "C",
+        "topic": "Kinematics"
+      },
+      {
+        "q": "In mechanics, which law states that an object at rest will stay at rest unless acted upon by an external force?",
+        "opts": [
+          "A. Newton's First Law",
+          "B. Newton's Second Law",
+          "C. Newton's Third Law",
+          "D. Law of Conservation of Energy"
+        ],
+        "ans": "A",
+        "topic": "Mechanics"
+      },
+      {
+        "q": "According to the first law of thermodynamics, what is the relationship between the heat added to a system and the change in internal energy of the system?",
+        "opts": [
+          "A. Q = mc\u0394T",
+          "B. Q = mL",
+          "C. Q = \u0394U + W",
+          "D. Q = P\u0394V"
+        ],
+        "ans": "C",
+        "topic": "Thermodynamics"
+      },
+      {
+        "q": "Which of the following waves requires a medium to propagate?",
+        "opts": [
+          "A. Electromagnetic waves",
+          "B. Sound waves",
+          "C. Light waves",
+          "D. Radio waves"
+        ],
+        "ans": "B",
+        "topic": "Waves"
+      },
+      {
+        "q": "In wave mechanics, what is the term used to describe the maximum displacement of a particle from its equilibrium position?",
+        "opts": [
+          "A. Wavelength",
+          "B. Frequency",
+          "C. Amplitude",
+          "D. Period"
+        ],
+        "ans": "C",
+        "topic": "Waves"
+      },
+      {
+        "q": "Which of the following is a scalar quantity in kinematics?",
+        "opts": [
+          "A. Velocity",
+          "B. Acceleration",
+          "C. Distance",
+          "D. Force"
+        ],
+        "ans": "C",
+        "topic": "Kinematics"
+      },
+      {
+        "q": "In mechanics, which of the following laws states that an object at rest will remain at rest unless acted upon by an external force?",
+        "opts": [
+          "A. Newton's First Law",
+          "B. Newton's Second Law",
+          "C. Newton's Third Law",
+          "D. Law of Conservation of Energy"
+        ],
+        "ans": "A",
+        "topic": "Mechanics"
+      },
+      {
+        "q": "According to the first law of thermodynamics, which of the following statements is true?",
+        "opts": [
+          "A. Energy cannot be created nor destroyed",
+          "B. Energy can be created but not destroyed",
+          "C. Energy can be destroyed but not created",
+          "D. Energy can be both created and destroyed"
+        ],
+        "ans": "A",
+        "topic": "Thermodynamics"
+      },
+      {
+        "q": "Which of the following waves require a medium to propagate?",
+        "opts": [
+          "A. Electromagnetic waves",
+          "B. Sound waves",
+          "C. Light waves",
+          "D. Radio waves"
+        ],
+        "ans": "B",
+        "topic": "Waves"
+      },
+      {
+        "q": "The speed of a wave is determined by which of the following factors?",
+        "opts": [
+          "A. Amplitude",
+          "B. Frequency",
+          "C. Wavelength",
+          "D. All of the above"
+        ],
+        "ans": "D",
+        "topic": "Waves"
+      },
+      {
+        "q": "Which of the following is a scalar quantity in kinematics?",
+        "opts": [
+          "A. Velocity",
+          "B. Acceleration",
+          "C. Distance",
+          "D. Force"
+        ],
+        "ans": "C",
+        "topic": "Kinematics"
+      },
+      {
+        "q": "In mechanics, what is the term used to describe the resistance of an object to a change in its state of motion?",
+        "opts": [
+          "A. Inertia",
+          "B. Friction",
+          "C. Gravity",
+          "D. Tension"
+        ],
+        "ans": "A",
+        "topic": "Mechanics"
+      },
+      {
+        "q": "Which of the following is a form of potential energy in thermodynamics?",
+        "opts": [
+          "A. Kinetic energy",
+          "B. Thermal energy",
+          "C. Chemical energy",
+          "D. Mechanical energy"
+        ],
+        "ans": "C",
+        "topic": "Thermodynamics"
+      },
+      {
+        "q": "In waves, what is the term used to describe the number of complete oscillations per unit time?",
+        "opts": [
+          "A. Wavelength",
+          "B. Amplitude",
+          "C. Frequency",
+          "D. Period"
+        ],
+        "ans": "C",
+        "topic": "Waves"
+      },
+      {
+        "q": "Which of the following equations represents Newton's second law of motion?",
+        "opts": [
+          "A. F = ma",
+          "B. F = mv^2",
+          "C. F = mgh",
+          "D. F = kx"
+        ],
+        "ans": "A",
+        "topic": "Mechanics"
+      },
+      {
+        "q": "Which of the following equations represents the relationship between velocity, time, and acceleration in kinematics?",
+        "opts": [
+          "A. v = at",
+          "B. v = a/t",
+          "C. v = a + t",
+          "D. v = a * t"
+        ],
+        "ans": "A",
+        "topic": "Kinematics"
+      },
+      {
+        "q": "In mechanics, which of the following is a scalar quantity?",
+        "opts": [
+          "A. Force",
+          "B. Velocity",
+          "C. Mass",
+          "D. Acceleration"
+        ],
+        "ans": "C",
+        "topic": "Mechanics"
+      },
+      {
+        "q": "According to the first law of thermodynamics, which of the following statements is true?",
+        "opts": [
+          "A. Energy cannot be created or destroyed",
+          "B. Energy can only be transferred as heat",
+          "C. Energy can be created in a closed system",
+          "D. Energy can be destroyed in an open system"
+        ],
+        "ans": "A",
+        "topic": "Thermodynamics"
+      },
+      {
+        "q": "Which of the following types of waves require a medium to propagate?",
+        "opts": [
+          "A. Electromagnetic waves",
+          "B. Sound waves",
+          "C. Light waves",
+          "D. Radio waves"
+        ],
+        "ans": "B",
+        "topic": "Waves"
+      },
+      {
+        "q": "In kinematics, which of the following equations represents the relationship between displacement, initial velocity, time, and acceleration?",
+        "opts": [
+          "A. d = v0t + 0.5at^2",
+          "B. d = v0t - 0.5at^2",
+          "C. d = v0 + at",
+          "D. d = v0 - at"
+        ],
+        "ans": "A",
+        "topic": "Kinematics"
+      },
+      {
+        "q": "Which of the following equations represents the relationship between velocity, time, and acceleration in kinematics?",
+        "opts": [
+          "A. v = u + at",
+          "B. s = ut + (1/2)at^2",
+          "C. v^2 = u^2 + 2as",
+          "D. s = (v + u)t/2"
+        ],
+        "ans": "A",
+        "topic": "Kinematics"
+      },
+      {
+        "q": "In mechanics, what is the term used to describe the resistance an object encounters when moving through a fluid?",
+        "opts": [
+          "A. Friction",
+          "B. Inertia",
+          "C. Drag",
+          "D. Tension"
+        ],
+        "ans": "C",
+        "topic": "Mechanics"
+      },
+      {
+        "q": "Which of the following statements is true about the First Law of Thermodynamics?",
+        "opts": [
+          "A. Energy cannot be created or destroyed",
+          "B. Heat always flows from a hot object to a cold object",
+          "C. The total entropy of an isolated system can never decrease",
+          "D. Work done on a system is equal to the change in its internal energy"
+        ],
+        "ans": "A",
+        "topic": "Thermodynamics"
+      },
+      {
+        "q": "In wave physics, what property of a wave is related to its amplitude?",
+        "opts": [
+          "A. Frequency",
+          "B. Wavelength",
+          "C. Speed",
+          "D. Intensity"
+        ],
+        "ans": "D",
+        "topic": "Waves"
+      },
+      {
+        "q": "Which of the following equations represents the relationship between period, frequency, and wavelength in wave physics?",
+        "opts": [
+          "A. T = 1/f",
+          "B. v = f\u03bb",
+          "C. \u03bb = v/f",
+          "D. T = \u03bb/v"
+        ],
+        "ans": "A",
+        "topic": "Waves"
+      },
+      {
+        "q": "Which of the following is a scalar quantity in kinematics?",
+        "opts": [
+          "A. Velocity",
+          "B. Acceleration",
+          "C. Distance",
+          "D. Force"
+        ],
+        "ans": "C",
+        "topic": "Kinematics"
+      },
+      {
+        "q": "In mechanics, which law states that an object at rest will stay at rest and an object in motion will stay in motion unless acted upon by an external force?",
+        "opts": [
+          "A. Newton's First Law of Motion",
+          "B. Newton's Second Law of Motion",
+          "C. Newton's Third Law of Motion",
+          "D. Law of Conservation of Energy"
+        ],
+        "ans": "A",
+        "topic": "Mechanics"
+      },
+      {
+        "q": "According to the first law of thermodynamics, which of the following statements is true?",
+        "opts": [
+          "A. Energy cannot be created or destroyed, only transferred or transformed",
+          "B. Heat always flows from a hot object to a cold object",
+          "C. The entropy of a system always decreases over time",
+          "D. Work done on a system is always equal to the change in its internal energy"
+        ],
+        "ans": "A",
+        "topic": "Thermodynamics"
+      },
+      {
+        "q": "In waves, the distance between two consecutive points that are in phase is known as:",
+        "opts": [
+          "A. Wavelength",
+          "B. Amplitude",
+          "C. Frequency",
+          "D. Period"
+        ],
+        "ans": "A",
+        "topic": "Waves"
+      },
+      {
+        "q": "Which of the following is an example of a longitudinal wave?",
+        "opts": [
+          "A. Sound wave",
+          "B. Water wave",
+          "C. Light wave",
+          "D. Radio wave"
+        ],
+        "ans": "A",
+        "topic": "Waves"
+      },
+      {
+        "q": "Which of the following is a scalar quantity in kinematics?",
+        "opts": [
+          "A. Velocity",
+          "B. Acceleration",
+          "C. Distance",
+          "D. Force"
+        ],
+        "ans": "C",
+        "topic": "Kinematics"
+      },
+      {
+        "q": "In mechanics, which of the following equations represents Newton's second law of motion?",
+        "opts": [
+          "A. F = ma",
+          "B. F = mg",
+          "C. F = mv",
+          "D. F = mgh"
+        ],
+        "ans": "A",
+        "topic": "Mechanics"
+      },
+      {
+        "q": "In thermodynamics, what is the relationship between the pressure, volume, and temperature of a gas in an ideal gas law?",
+        "opts": [
+          "A. PV = nRT",
+          "B. P = V/T",
+          "C. P = V/nT",
+          "D. P = nV/T"
+        ],
+        "ans": "A",
+        "topic": "Thermodynamics"
+      },
+      {
+        "q": "Which of the following waves require a medium to travel through?",
+        "opts": [
+          "A. Electromagnetic waves",
+          "B. Sound waves",
+          "C. Light waves",
+          "D. Radio waves"
+        ],
+        "ans": "B",
+        "topic": "Waves"
+      },
+      {
+        "q": "What is the speed of light in a vacuum?",
+        "opts": [
+          "A. 299,792,458 m/s",
+          "B. 100,000,000 m/s",
+          "C. 500,000,000 m/s",
+          "D. 200,000,000 m/s"
+        ],
+        "ans": "A",
+        "topic": "Waves"
+      },
+      {
+        "q": "Which of the following is a scalar quantity in kinematics?",
+        "opts": [
+          "A. Velocity",
+          "B. Acceleration",
+          "C. Distance",
+          "D. Force"
+        ],
+        "ans": "C",
+        "topic": "Kinematics"
+      },
+      {
+        "q": "In mechanics, what is the relationship between force, mass, and acceleration?",
+        "opts": [
+          "A. Force = mass x acceleration",
+          "B. Force = acceleration / mass",
+          "C. Force = mass / acceleration",
+          "D. Force = acceleration + mass"
+        ],
+        "ans": "A",
+        "topic": "Mechanics"
+      },
+      {
+        "q": "What is the first law of thermodynamics also known as?",
+        "opts": [
+          "A. Law of Conservation of Energy",
+          "B. Law of Entropy",
+          "C. Law of Thermodynamic Equilibrium",
+          "D. Law of Heat Transfer"
+        ],
+        "ans": "A",
+        "topic": "Thermodynamics"
+      },
+      {
+        "q": "In wave mechanics, what is the distance between two consecutive crests or troughs called?",
+        "opts": [
+          "A. Wavelength",
+          "B. Amplitude",
+          "C. Frequency",
+          "D. Period"
+        ],
+        "ans": "A",
+        "topic": "Waves"
+      },
+      {
+        "q": "Which of the following is an example of a longitudinal wave?",
+        "opts": [
+          "A. Sound wave",
+          "B. Light wave",
+          "C. Water wave",
+          "D. Seismic wave"
+        ],
+        "ans": "A",
+        "topic": "Waves"
+      }
+    ],
+    "diag_score": 26,
+    "learning_path": [
+      "Kinematics",
+      "Waves",
+      "Thermodynamics",
+      "Mechanics"
+    ],
+    "strengths": [],
+    "weaknesses": [
+      "Kinematics",
+      "Mechanics",
+      "Thermodynamics",
+      "Waves"
+    ]
+  }
+}

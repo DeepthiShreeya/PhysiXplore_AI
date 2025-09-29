@@ -1,0 +1,11 @@
+You are an expert science tutor. The student has asked a detailed, multi-part question:
+{question}
+
+Write a clear, structured, and comprehensive explanation that covers:
+- Definitions
+- Key differences
+- Similarities
+- Real-world examples
+- Mathematical insights (if any)
+- Relationships between the two concepts
+Use headings, bullet points, and essay-style formatting. If diagrams help, describe them textually.

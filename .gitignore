@@ -1,0 +1,22 @@
+
+.env
+.env.*
+
+# Secrets
+.env
+.env.*
+PhysiXplore AI/.env
+
+# Caches & temps
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+~$*.docx
+
+# Large/media (optional)
+*.wav
+*.mp3
+*.mp4
+*.pdf
+*.png
+*.jpg
